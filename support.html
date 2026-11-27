@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUMEN 光筛 · 支持与帮助</title>
+<style>
+  :root{color-scheme:light dark}*{box-sizing:border-box}
+  body{margin:0;padding:28px 20px 64px;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;line-height:1.75;font-size:16px;background:#f6f6f7;color:#1c1c1e;-webkit-text-size-adjust:100%}
+  main{max-width:720px;margin:0 auto;background:#fff;border-radius:18px;padding:28px 24px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  h1{font-size:24px;margin:0 0 6px}
+  .sub{color:#8e8e93;font-size:14px;margin-bottom:26px}
+  h2{font-size:17px;margin:30px 0 8px;padding-left:10px;border-left:3px solid #b8913f}
+  p,li{font-size:15px;color:#3a3a3c}
+  .box{background:#faf6ec;border-radius:12px;padding:14px 16px;font-size:15px;color:#6b5320;margin:18px 0}
+  details{border-bottom:1px solid #ededf0;padding:12px 0}
+  summary{cursor:pointer;font-weight:600;font-size:15px}
+  footer{margin-top:34px;color:#8e8e93;font-size:13px}
+  @media(prefers-color-scheme:dark){body{background:#0d0d0f;color:#f2f2f7}main{background:#1c1c1e;box-shadow:none}p,li{color:#d1d1d6}.box{background:#241f16;color:#e0c37a}details{border-bottom-color:#2c2c2e}}
+</style></head><body><main>
+  <h1>LUMEN 光筛 · 支持与帮助</h1>
+  <p class="sub">本地 AI 选片 · 完全离线 · 版本 1.0.0</p>
+  <div class="box">遇到问题先看下面的常见问题；仍然解决不了，请发邮件到 593891991@qq.com，附上 iPhone 型号与 iOS 版本，我们通常在 2 个工作日内回复。</div>
+
+  <h2>常见问题</h2>
+
+  <details open><summary>标记「保留 / 待定 / 废片」之后，照片去哪了？</summary>
+    <p>主页默认只显示「待处理」队列。任何一次标记都会让照片离开这个队列，进入对应的分类（保留 / 待定 / 废片 / 白名单），所以顶部「剩余 N 张」只会减少、不会越筛越多。想回看就点上方对应分类的标签。</p></details>
+
+  <details><summary>AI 会自动删除我的照片吗？</summary>
+    <p>不会。AI 只做技术质检（失焦、曝光、噪点、闭眼、空帧）并打标记，去留完全由你决定。「废片」只是一个分类，文件还在 App 里，随时可以改回来。真正删除需要你手动多选后点删除。</p></details>
+
+  <details><summary>为什么有的照片没有内容标签？筛「人物」为什么是空的？</summary>
+    <p>内容类型由本机 Vision 识别，夜景、抽象画面、部分人像可能识别不出来。先看主页是否提示「N 张未分析」，点一下补跑分析；也可以在照片信息里点「识别不对？点此修改」手动指定类型。同类修正累计 3 张后，App 会自动学习并套用到相似照片。</p></details>
+
+  <details><summary>照片会上传吗？App 需要联网吗？</summary>
+    <p>不需要，也永远不会上传。LUMEN 完全离线运行：没有账号、没有服务器、没有第三方统计或广告 SDK。所有分析、滤镜、水印都在本机完成。</p></details>
+
+  <details><summary>换手机 / 重装 App，数据还在吗？</summary>
+    <p>全部数据（照片副本、项目、标记、滤镜与水印）都保存在本机的 App 沙盒里。卸载 App 会一并删除；用 iCloud/iTunes 整机备份可以恢复。重要成片建议先「导出」到 App 外或保存到相册。</p></details>
+
+  <details><summary>导入慢、分析很久，正常吗？</summary>
+    <p>首次导入要生成缩略图并跑本地 AI，照片多时需要几分钟，进度面板会显示剩余张数与预计时间，可以「后台继续」。建议插上电源、连接 Wi-Fi（不影响离线功能）时批量处理。</p></details>
+
+  <details><summary>滤镜从哪里来？可以自己导入吗？</summary>
+    <p>App 内置 58 条按编号排列的滤镜（1–58）。也可以在「滤镜」页右上角 ··· 里导入自己的 .cube / .3dl 文件，或直接导入整个文件夹。</p></details>
+
+  <details><summary>水印能批量加吗？横拍竖拍会不会乱？</summary>
+    <p>可以。大图里点「水印」调好位置、大小、角度与不透明度，再点「应用到全部图片」。App 会按照片的方向与像素尺寸逐张适配，横拍竖拍都保证水印完整落在画面内。</p></details>
+
+  <details><summary>导出的照片在哪里？</summary>
+    <p>导出会写到 App 内的 exports 目录，你可以分享出去或直接「保存到相册」。照片自带 RAW 原片时会一起导出，没有就只导出当前格式。</p></details>
+
+  <details><summary>存储空间不够怎么办？</summary>
+    <p>设置 → 数据里有「App 占用」明细，可以单独清理「缩略图缓存」「导出文件」，也可以「清理已导出照片的原图副本」——只删除已经导出过的照片原图，保留缩略图与预览，系统相册里的原图不受影响。</p></details>
+
+  <h2>联系我们</h2>
+  <p>邮箱：593891991@qq.com</p>
+  <p>我们通常在 2 个工作日内回复。</p>
+
+  <footer>LUMEN 光筛 · 本页面仅用于 App Store 商店元数据。</footer>
+</main></body></html>
